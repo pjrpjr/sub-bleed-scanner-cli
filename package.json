@@ -1,0 +1,32 @@
+{
+  "name": "sub-bleed-scanner-cli",
+  "version": "1.1.0",
+  "description": "100% local privacy-first CLI to detect hidden recurring subscriptions and silent price hikes from bank CSV statements.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "sub-bleed": "./bin/sub-bleed.mjs"
+  },
+  "files": [
+    "bin/",
+    "sub_bleed_scanner.py",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "personal-finance",
+    "subscriptions",
+    "consumer-rights",
+    "privacy",
+    "csv",
+    "cli"
+  ],
+  "homepage": "https://zerobox.fastmesh.dev/app/sub-bleed-killer",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pjrpjr/sub-bleed-scanner-cli.git"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
