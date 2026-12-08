@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sub-bleed-scanner-cli"
+version = "1.0.0"
+description = "100% local privacy-first CLI to detect hidden recurring subscriptions and silent price hikes from bank CSV statements."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+keywords = ["personal-finance", "subscriptions", "consumer-rights", "privacy", "csv", "cli"]
+
+[project.scripts]
+sub-bleed = "sub_bleed_scanner:main"
+
+[project.urls]
+Homepage = "https://zerobox.fastmesh.dev/app/sub-bleed-killer?ref=gh_sub_cli"
+Repository = "https://github.com/pjrpjr/sub-bleed-scanner-cli"
